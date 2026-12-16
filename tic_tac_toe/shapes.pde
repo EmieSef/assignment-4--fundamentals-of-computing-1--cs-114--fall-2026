@@ -7,12 +7,10 @@ void drawBoard() {
  line(0, 2*(HEIGHT_OF_CANVAS)/3, WIDTH_OF_CANVAS, 2*(HEIGHT_OF_CANVAS)/3);
 }
 
-void drawCircle() {
-  stroke(42, 82, 190);
-  circle(xPos, yPos, CIRCLE_SIZE);
+void drawX(int xPos, int yPos) {
+  text("X", xPos, yPos);
 }
 
-void drawX() {
-  stroke(247, 2, 42);
-  text("X", xPos, yPos);
+void drawCircle(int xPos, int yPos) {
+  circle(xPos, yPos, CIRCLE_SIZE);
 }
